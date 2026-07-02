@@ -1,0 +1,189 @@
+[
+  {
+    "id": "doctor-krankenhaus",
+    "sceneId": "doctor",
+    "word": "Krankenhaus",
+    "meaningZh": "医院",
+    "parts": [
+      { "text": "krank", "meaningZh": "生病的" },
+      { "text": "Haus", "meaningZh": "房子" }
+    ],
+    "memoryHintZh": "把它想成“生病的人去的房子”，就是医院。",
+    "example": {
+      "de": "Das Krankenhaus ist gleich um die Ecke.",
+      "zh": "医院就在拐角附近。"
+    },
+    "choices": ["药店", "医院", "保险", "预约"],
+    "correctChoiceIndex": 1,
+    "priority": 5,
+    "tags": ["place", "medical"]
+  },
+  {
+    "id": "doctor-apotheke",
+    "sceneId": "doctor",
+    "word": "Apotheke",
+    "meaningZh": "药店",
+    "parts": [
+      { "text": "Apothek", "meaningZh": "药房词根" },
+      { "text": "e", "meaningZh": "名词结尾" }
+    ],
+    "memoryHintZh": "看到绿色十字标志，想到 Apotheke 就是药店。",
+    "example": {
+      "de": "Die Apotheke hat heute bis acht Uhr offen.",
+      "zh": "这家药店今天营业到八点。"
+    },
+    "choices": ["急诊", "牙医", "药店", "发烧"],
+    "correctChoiceIndex": 2,
+    "priority": 4,
+    "tags": ["place", "medical"]
+  },
+  {
+    "id": "doctor-arzt",
+    "sceneId": "doctor",
+    "word": "Arzt",
+    "meaningZh": "医生",
+    "parts": [
+      { "text": "Arzt", "meaningZh": "医生" }
+    ],
+    "memoryHintZh": "看病时最常说的职业词，直接记成医生。",
+    "example": {
+      "de": "Der Arzt kommt in fünf Minuten.",
+      "zh": "医生五分钟后过来。"
+    },
+    "choices": ["医生", "药", "病人", "护士"],
+    "correctChoiceIndex": 0,
+    "priority": 5,
+    "tags": ["person", "medical"]
+  },
+  {
+    "id": "doctor-zahnarzt",
+    "sceneId": "doctor",
+    "word": "Zahnarzt",
+    "meaningZh": "牙医",
+    "parts": [
+      { "text": "Zahn", "meaningZh": "牙齿" },
+      { "text": "Arzt", "meaningZh": "医生" }
+    ],
+    "memoryHintZh": "牙齿的医生，就是 Zahnarzt。",
+    "example": {
+      "de": "Ich habe morgen einen Termin beim Zahnarzt.",
+      "zh": "我明天和牙医有预约。"
+    },
+    "choices": ["牙医", "医院", "止痛药", "救护车"],
+    "correctChoiceIndex": 0,
+    "priority": 4,
+    "tags": ["person", "medical"]
+  },
+  {
+    "id": "doctor-termin",
+    "sceneId": "doctor",
+    "word": "Termin",
+    "meaningZh": "预约",
+    "parts": [
+      { "text": "Termin", "meaningZh": "约定时间" }
+    ],
+    "memoryHintZh": "看病前先定时间，Termin 就是预约。",
+    "example": {
+      "de": "Haben Sie einen Termin für heute?",
+      "zh": "您今天有预约吗？"
+    },
+    "choices": ["门诊", "预约", "保险卡", "医生"],
+    "correctChoiceIndex": 1,
+    "priority": 5,
+    "tags": ["process", "medical"]
+  },
+  {
+    "id": "doctor-krankenkasse",
+    "sceneId": "doctor",
+    "word": "Krankenkasse",
+    "meaningZh": "医保机构",
+    "parts": [
+      { "text": "krank", "meaningZh": "生病的" },
+      { "text": "Kasse", "meaningZh": "基金、柜台" }
+    ],
+    "memoryHintZh": "和生病费用相关的钱袋子，就是医保机构。",
+    "example": {
+      "de": "Bitte bringen Sie Ihre Karte von der Krankenkasse mit.",
+      "zh": "请带上您的医保卡。"
+    },
+    "choices": ["医保机构", "诊所", "折扣", "咳嗽"],
+    "correctChoiceIndex": 0,
+    "priority": 3,
+    "tags": ["insurance", "medical"]
+  },
+  {
+    "id": "doctor-versicherung",
+    "sceneId": "doctor",
+    "word": "Versicherung",
+    "meaningZh": "保险",
+    "parts": [
+      { "text": "versichern", "meaningZh": "投保、保证" },
+      { "text": "ung", "meaningZh": "名词后缀" }
+    ],
+    "memoryHintZh": "和保障相关的名词，看到它先想保险。",
+    "example": {
+      "de": "Ohne Versicherung wird die Behandlung teuer.",
+      "zh": "没有保险的话治疗会很贵。"
+    },
+    "choices": ["处方", "保险", "预约", "过敏"],
+    "correctChoiceIndex": 1,
+    "priority": 3,
+    "tags": ["insurance", "medical"]
+  },
+  {
+    "id": "doctor-schmerzen",
+    "sceneId": "doctor",
+    "word": "Schmerzen",
+    "meaningZh": "疼痛",
+    "parts": [
+      { "text": "Schmerz", "meaningZh": "痛" },
+      { "text": "en", "meaningZh": "复数结尾" }
+    ],
+    "memoryHintZh": "身体哪里痛，就能用 Schmerzen 表达疼痛。",
+    "example": {
+      "de": "Ich habe starke Schmerzen im Rücken.",
+      "zh": "我背部很疼。"
+    },
+    "choices": ["发烧", "药片", "疼痛", "检查"],
+    "correctChoiceIndex": 2,
+    "priority": 5,
+    "tags": ["symptom", "medical"]
+  },
+  {
+    "id": "doctor-fieber",
+    "sceneId": "doctor",
+    "word": "Fieber",
+    "meaningZh": "发烧",
+    "parts": [
+      { "text": "Fieber", "meaningZh": "发热" }
+    ],
+    "memoryHintZh": "体温高起来时，想到 Fieber 就是发烧。",
+    "example": {
+      "de": "Mein Kind hat seit gestern Fieber.",
+      "zh": "我孩子从昨天开始发烧。"
+    },
+    "choices": ["药店", "咳嗽", "发烧", "病房"],
+    "correctChoiceIndex": 2,
+    "priority": 4,
+    "tags": ["symptom", "medical"]
+  },
+  {
+    "id": "doctor-notfall",
+    "sceneId": "doctor",
+    "word": "Notfall",
+    "meaningZh": "紧急情况",
+    "parts": [
+      { "text": "Not", "meaningZh": "危难" },
+      { "text": "Fall", "meaningZh": "情况" }
+    ],
+    "memoryHintZh": "危急的一种情况，就是 Notfall。",
+    "example": {
+      "de": "Bei einem Notfall rufen Sie sofort an.",
+      "zh": "遇到紧急情况请立刻打电话。"
+    },
+    "choices": ["体检", "紧急情况", "护士站", "病历"],
+    "correctChoiceIndex": 1,
+    "priority": 5,
+    "tags": ["emergency", "medical"]
+  }
+]

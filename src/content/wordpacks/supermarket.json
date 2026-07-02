@@ -1,0 +1,188 @@
+[
+  {
+    "id": "supermarket-supermarkt",
+    "sceneId": "supermarket",
+    "word": "Supermarkt",
+    "meaningZh": "超市",
+    "parts": [
+      { "text": "Super", "meaningZh": "超级" },
+      { "text": "Markt", "meaningZh": "市场" }
+    ],
+    "memoryHintZh": "超级大的市场，直接联想到超市。",
+    "example": {
+      "de": "Der Supermarkt macht um neun Uhr zu.",
+      "zh": "超市九点关门。"
+    },
+    "choices": ["超市", "折扣", "收银台", "水果"],
+    "correctChoiceIndex": 0,
+    "priority": 5,
+    "tags": ["place", "shopping"]
+  },
+  {
+    "id": "supermarket-apfel",
+    "sceneId": "supermarket",
+    "word": "Apfel",
+    "meaningZh": "苹果",
+    "parts": [
+      { "text": "Apfel", "meaningZh": "苹果" }
+    ],
+    "memoryHintZh": "德国超市最常见的水果词之一，看到就记苹果。",
+    "example": {
+      "de": "Ein Kilo Apfel kostet heute weniger.",
+      "zh": "今天一公斤苹果更便宜。"
+    },
+    "choices": ["香蕉", "苹果", "面包", "牛奶"],
+    "correctChoiceIndex": 1,
+    "priority": 4,
+    "tags": ["food", "shopping"]
+  },
+  {
+    "id": "supermarket-banane",
+    "sceneId": "supermarket",
+    "word": "Banane",
+    "meaningZh": "香蕉",
+    "parts": [
+      { "text": "Banan", "meaningZh": "香蕉词根" },
+      { "text": "e", "meaningZh": "名词结尾" }
+    ],
+    "memoryHintZh": "发音和英文 banana 很像，直接联想到香蕉。",
+    "example": {
+      "de": "Die Banane ist schon reif.",
+      "zh": "这根香蕉已经熟了。"
+    },
+    "choices": ["鸡蛋", "胡萝卜", "香蕉", "水"],
+    "correctChoiceIndex": 2,
+    "priority": 4,
+    "tags": ["food", "shopping"]
+  },
+  {
+    "id": "supermarket-gemuese",
+    "sceneId": "supermarket",
+    "word": "Gemüse",
+    "meaningZh": "蔬菜",
+    "parts": [
+      { "text": "Ge", "meaningZh": "集合前缀" },
+      { "text": "müse", "meaningZh": "蔬菜词形" }
+    ],
+    "memoryHintZh": "买菜区常见的大牌子，Gemüse 就是蔬菜。",
+    "example": {
+      "de": "Frisches Gemüse liegt links am Eingang.",
+      "zh": "新鲜蔬菜在入口左边。"
+    },
+    "choices": ["蔬菜", "水果", "调料", "饮料"],
+    "correctChoiceIndex": 0,
+    "priority": 5,
+    "tags": ["food", "shopping"]
+  },
+  {
+    "id": "supermarket-milch",
+    "sceneId": "supermarket",
+    "word": "Milch",
+    "meaningZh": "牛奶",
+    "parts": [
+      { "text": "Milch", "meaningZh": "牛奶" }
+    ],
+    "memoryHintZh": "冷藏柜里经常看到的短词，Milch 就是牛奶。",
+    "example": {
+      "de": "Wir brauchen noch Milch für das Frühstück.",
+      "zh": "我们早餐还需要牛奶。"
+    },
+    "choices": ["酸奶", "黄油", "牛奶", "果汁"],
+    "correctChoiceIndex": 2,
+    "priority": 4,
+    "tags": ["food", "shopping"]
+  },
+  {
+    "id": "supermarket-brot",
+    "sceneId": "supermarket",
+    "word": "Brot",
+    "meaningZh": "面包",
+    "parts": [
+      { "text": "Brot", "meaningZh": "面包" }
+    ],
+    "memoryHintZh": "德国主食高频词，早餐想到 Brot。",
+    "example": {
+      "de": "Das Brot ist noch warm.",
+      "zh": "这块面包还是热的。"
+    },
+    "choices": ["鸡蛋", "面包", "奶酪", "汤"],
+    "correctChoiceIndex": 1,
+    "priority": 4,
+    "tags": ["food", "shopping"]
+  },
+  {
+    "id": "supermarket-eier",
+    "sceneId": "supermarket",
+    "word": "Eier",
+    "meaningZh": "鸡蛋",
+    "parts": [
+      { "text": "Ei", "meaningZh": "蛋" },
+      { "text": "er", "meaningZh": "复数变化" }
+    ],
+    "memoryHintZh": "盒装的一颗颗蛋，Eier 就是鸡蛋。",
+    "example": {
+      "de": "Die Eier sind im Regal unten.",
+      "zh": "鸡蛋在下面那层货架。"
+    },
+    "choices": ["鸡蛋", "土豆", "番茄", "面条"],
+    "correctChoiceIndex": 0,
+    "priority": 4,
+    "tags": ["food", "shopping"]
+  },
+  {
+    "id": "supermarket-kasse",
+    "sceneId": "supermarket",
+    "word": "Kasse",
+    "meaningZh": "收银台",
+    "parts": [
+      { "text": "Kass", "meaningZh": "现金柜台词根" },
+      { "text": "e", "meaningZh": "名词结尾" }
+    ],
+    "memoryHintZh": "排队付款的地方，就是 Kasse。",
+    "example": {
+      "de": "Die Kasse dort ist gerade frei.",
+      "zh": "那边的收银台现在空着。"
+    },
+    "choices": ["超市", "折扣", "购物袋", "收银台"],
+    "correctChoiceIndex": 3,
+    "priority": 5,
+    "tags": ["checkout", "shopping"]
+  },
+  {
+    "id": "supermarket-rabatt",
+    "sceneId": "supermarket",
+    "word": "Rabatt",
+    "meaningZh": "折扣",
+    "parts": [
+      { "text": "Rabatt", "meaningZh": "折价" }
+    ],
+    "memoryHintZh": "看到红色价格牌时，先联想 Rabatt 是折扣。",
+    "example": {
+      "de": "Heute gibt es zehn Prozent Rabatt.",
+      "zh": "今天有九折优惠。"
+    },
+    "choices": ["原价", "发票", "折扣", "会员卡"],
+    "correctChoiceIndex": 2,
+    "priority": 3,
+    "tags": ["price", "shopping"]
+  },
+  {
+    "id": "supermarket-einkaufstasche",
+    "sceneId": "supermarket",
+    "word": "Einkaufstasche",
+    "meaningZh": "购物袋",
+    "parts": [
+      { "text": "Einkauf", "meaningZh": "购物" },
+      { "text": "Tasche", "meaningZh": "袋子" }
+    ],
+    "memoryHintZh": "购物时用的袋子，就是 Einkaufstasche。",
+    "example": {
+      "de": "Haben Sie eine Einkaufstasche dabei?",
+      "zh": "您带购物袋了吗？"
+    },
+    "choices": ["零钱包", "购物袋", "手套", "购物车"],
+    "correctChoiceIndex": 1,
+    "priority": 3,
+    "tags": ["bag", "shopping"]
+  }
+]
